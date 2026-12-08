@@ -1092,24 +1092,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682"
 
 [[package]]
-name = "jobserver"
-version = "0.1.35"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1c00acbd29eabad4a2392fa0e921c874934dbbf4194312ad20f04a0ed67a3cb3"
-dependencies = [
- "getrandom 0.4.3",
- "libc",
-]
-
-[[package]]
-name = "jobserver-gate"
-version = "0.1.0"
-source = "git+https://github.com/tomet-lang/jobserver-gate.git#d41e76767dc948cf89df3a1440968f8dd91c4ff8"
-dependencies = [
- "jobserver",
-]
-
-[[package]]
 name = "js-sys"
 version = "0.3.106"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1636,6 +1618,11 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4"
 
 [[package]]
+name = "repo-dirs"
+version = "0.1.0"
+source = "git+https://github.com/tomet-lang/repo-dirs.git#69e2eab87f5b6c234aa2138f99a261c0c890c90f"
+
+[[package]]
 name = "reqwest"
 version = "0.12.28"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1933,10 +1920,10 @@ dependencies = [
 
 [[package]]
 name = "sisho-sdk"
-version = "0.1.0"
-source = "git+https://github.com/tomet-lang/sisho.git#3456afb7deb7e6f077e0e1282a6af500f4ebd847"
+version = "0.1.1"
+source = "git+https://github.com/tomet-lang/sisho.git#5b30cb9fc44018b0812a4811b1fb8ff9e22ee45a"
 dependencies = [
- "jobserver-gate",
+ "repo-dirs",
  "serde",
  "serde_json",
 ]
